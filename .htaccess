@@ -1,0 +1,5 @@
+# Bawal patakbuhin ang scripts dito, litrato lang ang dapat nandito
+<FilesMatch "\.(php|php[0-9]|phtml|phar|cgi|pl|py)$">
+    Require all denied
+</FilesMatch>
+Options -Indexes
