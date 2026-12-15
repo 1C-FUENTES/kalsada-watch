@@ -1,0 +1,12 @@
+# Photos uploaded by residents (keep the folder and its .htaccess)
+uploads/*
+!uploads/.htaccess
+
+# Local / editor files
+.env
+.vscode/
+.idea/
+*.log
+Thumbs.db
+desktop.ini
+.DS_Store
